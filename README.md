@@ -53,3 +53,9 @@ docker run -it --rm --privileged -p 8080:8080 openplc:v3
 
 ### EtherCAT capability
 To build with EtherCAT capability try `./install.sh linux ethercat` for more information see `utils/ethercat_src`
+
+
+
+## Contribuição
+
+Alteração realizada por Ian para realização da atividade de Git e GitHub.
